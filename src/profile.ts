@@ -1,7 +1,7 @@
 import { z } from 'astro/zod';
 import { parse } from 'yaml';
 import profileText from '../content/profile.yaml?raw';
-import backgroundText from '../content/background.yaml?raw';
+import appointmentsText from '../content/appointments.yaml?raw';
 
 const text = z.string().trim().min(1);
 
@@ -16,15 +16,10 @@ export const profile = z.object({
   specialization: text,
 }).parse(parse(profileText));
 
-export const background = z.array(z.object({
+export const appointments = z.array(z.object({
   organization: text,
   role: text,
   dates: text,
-})).parse(parse(backgroundText));
-
-import appointmentsText from '../content/appointments.yaml?raw';
-export const appointments = z.array(z.object({
- organization: text, role: text, dates: text,
 })).parse(parse(appointmentsText));
 
 import skillsText from '../content/skills.yaml?raw';

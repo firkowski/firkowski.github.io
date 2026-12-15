@@ -8,7 +8,7 @@
 | AMZ and ETH | [content/experience/](content/experience/) |
 | Featured project and project rows | [content/projects/](content/projects/) |
 | Skill categories and tools | [content/skills.yaml](content/skills.yaml) |
-| Earlier jobs and education, in display order | [content/background.yaml](content/background.yaml) |
+| Short entries in My journey, in display order | [content/appointments.yaml](content/appointments.yaml) |
 | Photographs, project illustrations and video posters | [public/images/](public/images/) |
 | Local simulations | [public/videos/](public/videos/) |
 | Colours, font, indents, content width | [src/styles/theme.css](src/styles/theme.css) |
@@ -39,7 +39,7 @@ expanded: true
 
 ## Compact rows and other roles
 
-Use `compact: true` on projects that need just a title, discipline and year. Edit `content/appointments.yaml` for the short teaching and Safran roles. Use regular "-" dashes and "/" separators in visible text.
+Use `compact: true` on projects that need just a title, discipline and year. Edit `content/appointments.yaml` for the teaching role, Safran and the BSc. Use regular "-" dashes and "/" separators in visible text.
 
 ## HEXUMI
 

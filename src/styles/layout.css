@@ -136,7 +136,6 @@ article:last-child {
 .meta span,
 .meta time,
 summary span,
-.background-row span,
 figcaption {
   color: var(--secondary);
 }
@@ -180,18 +179,14 @@ main p + p {
 .feature h4 {
   font-size: min(4.8vw, 80px);
 }
-details,
-.background-row {
+details {
   margin-left: var(--indent);
   border-top: 1px solid var(--divider);
 }
-summary,
-.background-row {
+summary {
   align-items: baseline;
   padding: 1em 0;
   display: grid;
-}
-summary {
   cursor: pointer;
   grid-template-columns: 58% 1fr 10% 4%;
   list-style: none;
@@ -209,8 +204,7 @@ summary i:after {
 details[open] summary i:after {
   content: "−";
 }
-summary strong,
-.background-row strong {
+summary strong {
   font-size: 1.52em;
   font-weight: var(--weight);
   letter-spacing: -0.044em;
@@ -242,15 +236,6 @@ summary time {
 .source {
   margin-top: 1.5em;
   display: inline-block;
-}
-.background-row {
-  grid-template-columns: 40% 1fr auto;
-}
-.background-row strong {
-  font-size: 1.25em;
-}
-.background-row span:nth-child(2) {
-  padding-right: 1em;
 }
 footer {
   padding-block: 3em;
@@ -363,21 +348,15 @@ footer div {
   .feature h4 {
     font-size: clamp(34px, 8vw, 56px);
   }
-  summary,
-  .background-row {
+  summary {
     grid-template-columns: 1fr auto auto;
     gap: 4px 10px;
   }
-  .background-row {
-    grid-template-columns: 1fr auto;
-  }
-  summary span,
-  .background-row span:nth-child(2) {
+  summary span {
     grid-area: 2/1 / auto/-1;
     font-size: 14px;
   }
-  summary strong,
-  .background-row strong {
+  summary strong {
     padding: 0;
     font-size: 18px;
   }

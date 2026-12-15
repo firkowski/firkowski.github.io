@@ -4,7 +4,7 @@ import Experience from '../components/Experience.astro';
 import Projects from '../components/Projects.astro';
 import Skills from '../components/Skills.astro';
 import Footer from '../components/Footer.astro';
-import { profile, background } from '../profile';
+import { profile } from '../profile';
 import '../styles/theme.css';
 import '../styles/layout.css';
 import '../styles/motion.css';
@@ -37,16 +37,6 @@ const title = profile.name + ' | Portfolio | ' + profile.role;
       <Experience />
       <Projects />
       <Skills />
-      <section id="background" class="page">
-        <h2>Background</h2>
-        {background.map(item => (
-          <div class="background-row">
-            <strong>{item.organization}</strong>
-            <span>{item.role}</span>
-            <span>{item.dates}</span>
-          </div>
-        ))}
-      </section>
     </main>
     <Footer />
   <script>import '../simulations';</script>
