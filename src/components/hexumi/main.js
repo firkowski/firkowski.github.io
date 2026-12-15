@@ -6,10 +6,9 @@ function init() {
   if (!root) return;
   const canvas = root.querySelector('canvas');
   const button = root.querySelector('button');
-  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   const walk = gait();
   const draw = renderer(canvas, document.querySelector('#hex-cad').textContent.trim());
-  let playing = !reduced.matches;
+  let playing = true;
   let visible = false;
   let phase = 0.22;
   let last = null;
@@ -38,12 +37,6 @@ function init() {
   button.addEventListener('click', () => {
     playing = !playing;
     update();
-  });
-  reduced.addEventListener('change', () => {
-    if (reduced.matches) {
-      playing = false;
-      update();
-    }
   });
   document.addEventListener('visibilitychange', update);
   new ResizeObserver(() => {

@@ -1,14 +1,15 @@
 
-const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 for (const button of document.querySelectorAll<HTMLButtonElement>('.simulation')) {
   const video = button.querySelector('video')!;
   const row = button.closest('details')!;
   const description = button.getAttribute('aria-label')!.slice('Play '.length);
-  let enabled = !reduced.matches;
+  let enabled = true;
   let visible = false;
+  video.muted = true;
+  video.defaultMuted = true;
 
   function sync() {
-    if (visible && enabled && row.open) {
+    if (visible && enabled && row.open && !document.hidden) {
       video.play().catch(() => { /* Browser may require a tap. Keep the poster. */ });
     } else {
       video.pause();
@@ -20,7 +21,7 @@ for (const button of document.querySelectorAll<HTMLButtonElement>('.simulation')
     enabled = video.paused;
     sync();
   };
-  reduced.addEventListener('change', () => { enabled = !reduced.matches; sync(); });
+  document.addEventListener('visibilitychange', sync);
   row.addEventListener('toggle', sync);
   new IntersectionObserver(([entry]) => {
     visible = entry.isIntersecting;

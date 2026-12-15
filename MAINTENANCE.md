@@ -34,7 +34,7 @@ expanded: true
 - **Start expanded** with `expanded: true`. Remove it from the spacecraft project if you only want the new row open.
 - **Feature a project** with `featured: true`, a `context` label, and its Markdown body. HEXUMI also uses `viewer: hexumi` to load its walking visualization.
 - **Use a still image** with `media: /images/filename.webp` and a description in `alt`. Omit the poster.
-- **Use video** with a silent MP4 or WebM and an optional still poster. A video plays when visible unless reduced motion is enabled. Click or tap the simulation to pause or resume it.
+- **Use video** with a silent MP4 or WebM and an optional still poster. A muted video starts when its expanded row is visible, including with reduced motion. Click or tap the simulation to pause or resume it.
 - **Hide an entry** with `draft: true`. Drafts are hidden only on the rendered page. Files pushed to a public repository are public, and everything in public/ ships with the site.
 
 ## Compact rows and other roles
@@ -43,7 +43,7 @@ Use `compact: true` on projects that need just a title, discipline and year. Edi
 
 ## HEXUMI
 
-The viewer lives in `src/components/hexumi/`. Its only control is Play/Pause. The robot walks forward in a fixed view, starts paused for reduced motion, and pauses offscreen. Its prepared geometry includes the Pi and ports. Edit its wording in `content/projects/hexumi.md`. Keep the CAD credits. The rendering is a kinematic preview with illustrative wiring and minor board details.
+The viewer lives in `src/components/hexumi/`. Its only control is Play/Pause. The robot walks forward in a fixed view, starts automatically when visible, and pauses offscreen. Manual pauses persist when scrolling away and back. Reduced motion still disables the page transitions. Its prepared geometry includes the Pi and ports. Edit its wording in `content/projects/hexumi.md`. Keep the CAD credits. The rendering is a kinematic preview with illustrative wiring and minor board details.
 
 Replace `public/CV.pdf` to update the CV linked at the top.
 

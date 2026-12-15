@@ -17,7 +17,7 @@ const video = media && /\.(mp4|webm)$/i.test(media);
   <div class="reveal"><div class="detail">
     {video ? (
       <button type="button" class="simulation" aria-label={'Play simulation. ' + alt}>
-        <video style={aspect ? {aspectRatio: "auto " + aspect} : undefined} src={media} poster={poster} aria-hidden="true" muted loop playsinline disablepictureinpicture disableRemotePlayback preload="none"></video>
+        <video style={aspect ? {aspectRatio: "auto " + aspect} : undefined} src={media} poster={poster} aria-hidden="true" autoplay muted loop playsinline disablepictureinpicture disableRemotePlayback preload="none"></video>
       </button>
     ) : media && <img src={media} alt={alt ?? ''} loading="lazy" />}
     <div>
