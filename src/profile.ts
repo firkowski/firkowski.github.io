@@ -14,7 +14,6 @@ export const profile = z.object({
   linkedin: z.url(),
   statement: text,
   specialization: text,
-  cv: text.regex(/^\/[\w.-]+\.pdf$/),
 }).parse(parse(profileText));
 
 export const background = z.array(z.object({

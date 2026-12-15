@@ -45,8 +45,6 @@ Use `compact: true` on projects that need just a title, discipline and year. Edi
 
 The viewer lives in `src/components/hexumi/`. Its only control is Play/Pause. The robot walks forward in a fixed view, starts automatically when visible, and pauses offscreen. Manual pauses persist when scrolling away and back. Reduced motion still disables the page transitions. Its prepared geometry includes the Pi and ports. Edit its wording in `content/projects/hexumi.md`. Keep the CAD credits. The rendering is a kinematic preview with illustrative wiring and minor board details.
 
-Replace `public/CV.pdf` to update the CV linked at the top.
-
 ## Add experience
 
 Copy [the experience template](content/templates/experience.md) into `content/experience/`. Update the role, organization, date range, photo, credit and source. Put image files directly in `public/images/` and reference them as `/images/name.webp`. The layout crops photos to a wide frame and displays them in monochrome. Check that the subject is visible on both desktop and phone.
