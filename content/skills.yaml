@@ -1,0 +1,37 @@
+- category: Programming
+  items:
+    - C
+    - C++17/20
+    - Python (PyTorch)
+    - MATLAB
+    - Rust
+
+- category: Robotics & simulation
+  items:
+    - ROS 2
+    - NVIDIA Isaac Sim
+    - NVIDIA Isaac Lab
+    - MuJoCo
+    - Simulink
+
+- category: Embedded systems
+  items:
+    - STM32
+    - NVIDIA Jetson Orin
+    - FreeRTOS
+    - Zephyr
+    - micro-ROS
+
+- category: CAD/FEM
+  items:
+    - PTC Creo
+    - SOLIDWORKS
+    - CATIA
+    - Fusion 360
+    - ANSYS Mechanical (incl. APDL)
+
+- category: Tools
+  items:
+    - Linux (Arch-based, Debian-based)
+    - Docker
+    - Git

@@ -7,6 +7,7 @@
 | Name, statement, email, social links | [content/profile.yaml](content/profile.yaml) |
 | AMZ and ETH | [content/experience/](content/experience/) |
 | Featured project and project rows | [content/projects/](content/projects/) |
+| Skill categories and tools | [content/skills.yaml](content/skills.yaml) |
 | Earlier jobs and education, in display order | [content/background.yaml](content/background.yaml) |
 | Photographs, project illustrations and video posters | [public/images/](public/images/) |
 | Local simulations | [public/videos/](public/videos/) |

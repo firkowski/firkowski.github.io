@@ -1,0 +1,16 @@
+---
+import { skills } from '../profile';
+---
+<section id="skills" class="page">
+  <h2>Skills</h2>
+  <dl class="skills-list">
+    {skills.map(({ category, items }) => (
+      <div class="skills-row">
+        <dt>{category}</dt>
+        <dd>{items.map((item, index) => (
+          <>{index > 0 && <span class="skill-separator" aria-hidden="true"> / </span>}<span class="skill">{item}</span></>
+        ))}</dd>
+      </div>
+    ))}
+  </dl>
+</section>

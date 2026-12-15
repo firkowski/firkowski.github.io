@@ -27,3 +27,9 @@ import appointmentsText from '../content/appointments.yaml?raw';
 export const appointments = z.array(z.object({
  organization: text, role: text, dates: text,
 })).parse(parse(appointmentsText));
+
+import skillsText from '../content/skills.yaml?raw';
+export const skills = z.array(z.object({
+  category: text,
+  items: z.array(text).min(1),
+})).parse(parse(skillsText));

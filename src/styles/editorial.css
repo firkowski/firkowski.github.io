@@ -141,3 +141,49 @@
     margin-bottom: 0.25em;
   }
 }
+
+.skills-list {
+  margin: 0 0 0 var(--indent);
+}
+.skills-row {
+  display: grid;
+  grid-template-columns: 28% 1fr;
+  align-items: baseline;
+  gap: 4%;
+  padding: 1.1em 0;
+  border-top: 1px solid var(--divider);
+}
+.skills-row dt {
+  font-size: 1.25em;
+  letter-spacing: -0.04em;
+}
+.skills-row dd {
+  margin: 0;
+  line-height: 1.55;
+}
+.skill-separator {
+  color: var(--secondary);
+}
+.skill {
+  display: inline-block;
+}
+@media (max-width: 800px) {
+  .skills-list {
+    margin-left: var(--indent);
+  }
+  .skills-row {
+    grid-template-columns: 1fr;
+    gap: 0.45em;
+  }
+  .skills-row dt {
+    font-size: 18px;
+  }
+  .skills-row dd {
+    font-size: 16px;
+  }
+}
+@media (max-width: 375px) {
+  .skill {
+    display: inline;
+  }
+}
