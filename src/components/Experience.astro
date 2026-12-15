@@ -1,0 +1,39 @@
+---
+import { appointments } from '../profile';
+import { getCollection, render } from 'astro:content';
+const roles = (await getCollection('experience', entry => !entry.data.draft))
+  .sort((a,b) => a.data.order - b.data.order);
+---
+<section id="journey" class="page">
+  <h2>My journey</h2>
+  {roles.map(async role => {
+    const { Content } = await render(role);
+    const { organization, dates, position, image, alt, credit, source } = role.data;
+    return (
+      <article>
+        <div class="meta">
+          <h3>{organization}</h3>
+          <span>{dates}</span>
+        </div>
+        <div class="job">
+          <figure>
+            <img src={image} alt={alt} loading="lazy" decoding="async" />
+            <figcaption><a href={source}>{credit}</a></figcaption>
+          </figure>
+          <div>
+            <h4>{position}</h4>
+            <Content />
+          </div>
+        </div>
+      </article>
+    );
+  })}
+<div class="appointments">
+    {appointments.map(item => (
+      <div class="appointment">
+        <div><h3>{item.organization}</h3><span class="reverse">{item.role}</span></div>
+        <span class="dates">{item.dates}</span>
+      </div>
+    ))}
+  </div>
+</section>

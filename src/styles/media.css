@@ -1,0 +1,26 @@
+/* Keep the white of the plots and robot illustration on the same paper as the text. */
+.detail,
+.simulation {
+  background: var(--paper);
+  isolation: isolate;
+}
+.simulation {
+  appearance: none;
+  width: 100%;
+  border: 0;
+  padding: 0;
+  display: block;
+  cursor: pointer;
+  color: inherit;
+}
+#hexumi .detail img,
+.simulation video {
+  mix-blend-mode: multiply;
+}
+.simulation video {
+  filter: brightness(1.018);
+}
+/* Remove the one-pixel black edge in the original MPC recording. */
+#spacecraft-rendezvous video {
+  clip-path: inset(0 0.21% 0 0);
+}

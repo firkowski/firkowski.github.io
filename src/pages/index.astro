@@ -1,0 +1,52 @@
+---
+import Header from '../components/Header.astro';
+import Experience from '../components/Experience.astro';
+import Projects from '../components/Projects.astro';
+import Footer from '../components/Footer.astro';
+import { profile, background } from '../profile';
+import '../styles/theme.css';
+import '../styles/layout.css';
+import '../styles/motion.css';
+import '../styles/navigation.css';
+import '../styles/media.css';
+import '../styles/editorial.css';
+
+const title = profile.name + ' - ' + profile.role;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={profile.statement} />
+    <meta name="theme-color" content="#151515" />
+    <link rel="canonical" href={Astro.site} />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={profile.statement} />
+    <meta property="og:url" content={Astro.site} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+  </head>
+  <body>
+    <a class="skip" href="#journey">Skip to my journey</a>
+    <Header />
+    <main>
+      <Experience />
+      <Projects />
+      <section id="background" class="page">
+        <h2>Background</h2>
+        {background.map(item => (
+          <div class="background-row">
+            <strong>{item.organization}</strong>
+            <span>{item.role}</span>
+            <span>{item.dates}</span>
+          </div>
+        ))}
+      </section>
+    </main>
+    <Footer />
+  <script>import '../simulations';</script>
+  </body>
+</html>

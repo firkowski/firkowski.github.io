@@ -1,0 +1,29 @@
+---
+import { type CollectionEntry, render } from 'astro:content';
+
+interface Props { entry: CollectionEntry<'projects'> }
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const { title, discipline, year, media, poster, alt, github, expanded, aspect } = entry.data;
+const video = media && /\.(mp4|webm)$/i.test(media);
+---
+<details id={entry.id} open={expanded}>
+  <summary>
+    <strong>{title}</strong>
+    <span>{discipline}</span>
+    <time>{year}</time>
+    <i aria-hidden="true"></i>
+  </summary>
+  <div class="reveal"><div class="detail">
+    {video ? (
+      <button type="button" class="simulation" aria-label={'Play simulation. ' + alt}>
+        <video style={aspect ? {aspectRatio: "auto " + aspect} : undefined} src={media} poster={poster} aria-hidden="true" muted loop playsinline disablepictureinpicture disableRemotePlayback preload="none"></video>
+      </button>
+    ) : media && <img src={media} alt={alt ?? ''} loading="lazy" />}
+    <div>
+      <Content />
+      {github && <a class="source" href={github}>View on GitHub</a>}
+    </div>
+  </div>
+</div></details>
+

@@ -1,0 +1,17 @@
+---
+import './controls.css';
+import mesh from './robot.b64?raw';
+import credits from './credits.txt?raw';
+import photo from './hexumi.webp?url';
+---
+<div class="hex-viewer">
+<div class="hex-stage"><img src={photo} alt="HEXUMI, a six-legged robot with three servos per leg" loading="lazy" />
+<canvas role="img" aria-label="HEXUMI walking forward on alternating groups of three legs"></canvas>
+</div>
+<button type="button" class="play">Pause</button>
+</div>
+<script is:inline type="text/plain" id="hex-license" set:html={credits}></script>
+<script is:inline type="application/octet-stream" id="hex-cad" set:html={mesh}></script>
+<script>
+  import './main.js';
+</script>

@@ -1,0 +1,83 @@
+/* Isolated motion study. All section links and summary elements stay native. */
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    scroll-behavior: smooth;
+    --open-time: 320ms;
+    --close-time: 240ms;
+    --slide: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  /* The browser controls [open]. Grid lets the panel grow to its natural height. */
+  @supports selector(details::details-content) and (grid-template-rows: 0fr) {
+    details::details-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      overflow: clip;
+      /* Delay hiding until the slide finishes, including in WebKit. */
+      content-visibility: visible;
+      visibility: hidden;
+      transition:
+        grid-template-rows var(--close-time) var(--slide),
+        visibility var(--close-time) linear;
+    }
+    details[open]::details-content {
+      grid-template-rows: 1fr;
+      visibility: visible;
+      transition-duration: var(--open-time);
+    }
+    .reveal {
+      min-height: 0;
+      min-width: 0;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 145ms ease-out;
+    }
+    details[open] .reveal {
+      opacity: 1;
+      pointer-events: auto;
+      transition-duration: 180ms;
+    }
+  }
+
+  /* The horizontal stroke stays fixed as the vertical one folds away. */
+  summary i {
+    align-self: center;
+    justify-self: end;
+    position: relative;
+    width: 1em;
+    height: 1em;
+    margin-top: 0.2em;
+  }
+  summary i::before,
+  summary i::after,
+  details[open] summary i::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 0.04em;
+    width: 0.62em;
+    height: max(1px, 0.072em);
+    background: currentColor;
+    transform: translateY(-50%);
+  }
+  summary i::after {
+    transform: translateY(-50%) rotate(90deg);
+    transition: transform 200ms var(--slide);
+  }
+
+  @media (hover: hover) {
+    nav a,
+    footer div a,
+    summary strong {
+      text-decoration: underline;
+      text-decoration-color: transparent;
+      text-underline-offset: 0.15em;
+      transition: text-decoration-color 150ms ease;
+    }
+    nav a:hover,
+    footer div a:hover,
+    summary:hover strong {
+      text-decoration-color: currentColor;
+    }
+  }
+}

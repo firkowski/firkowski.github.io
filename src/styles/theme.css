@@ -1,0 +1,28 @@
+@font-face {
+  font-family: Inter;
+  src: url("/fonts/inter.woff2") format("woff2");
+  font-weight: 100 900;
+  font-display: swap;
+}
+:root {
+  --ink: #151515;
+  --paper: #ecece9;
+  --white: #f7f7f5;
+  --black: #101010;
+  --secondary: #535350;
+  --muted: #aaa;
+  --divider: #b6b6b1;
+  --section-line: #343432;
+  --font: Inter, Arial, sans-serif;
+  --weight: 430;
+  --display-spacing: -0.058em;
+  --page-width: 94.6%;
+  --max-width: 1600px;
+  --indent: 21.82%;
+}
+@media (width<=800px) {
+  :root {
+    --page-width: 91%;
+    --indent: 8%;
+  }
+}

@@ -1,0 +1,26 @@
+---
+import { profile } from '../profile';
+const [firstName, ...surname] = profile.name.split(' ');
+---
+<header class="page" id="top">
+  <nav aria-label="Main">
+    <span>{profile.role}</span>
+    <span>{profile.location}</span>
+    <div class="profiles">
+      <a href={profile.github} target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href={profile.cv} type="application/pdf" target="_blank" rel="noopener noreferrer" aria-label="CV (PDF)">CV</a>
+    </div>
+    <div class="sections">
+      <a href="#journey">My journey</a>
+      <a href="#projects">Projects</a>
+      <a href="#background">Background</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+  <h1>{firstName} <span>{surname.join(' ')}</span></h1>
+  <div class="intro">
+    <p class="lead">{profile.statement}</p>
+    <p>{profile.specialization}</p>
+  </div>
+</header>

@@ -1,0 +1,35 @@
+---
+import { getCollection, render } from 'astro:content';
+import Project from './Project.astro';
+import Hexumi from './hexumi/Hexumi.astro';
+const entries = (await getCollection('projects', entry => !entry.data.draft))
+  .sort((a, b) => a.data.order - b.data.order);
+---
+<section id="projects" class="page">
+  <h2>Selected projects</h2>
+  {entries.map(async entry => {
+    const { Content } = await render(entry);
+    const { title, year, github, demo, context, viewer, featured, compact, discipline } = entry.data;
+    if (compact) return <div class="brief-project" id={entry.id}>
+      <h3>{title}</h3><span>{discipline}</span><time>{year}</time>
+    </div>;
+    if (!featured) return <Project entry={entry} />;
+    return (
+      <article id={entry.id}>
+        <div class="meta"><span><span class="reverse">{context}</span></span><time>{year}</time></div>
+        <div class="feature">
+          {viewer === 'hexumi' && <Hexumi />}
+          <div>
+            <h3>{title}</h3>
+            <Content />
+            <div class="project-links">
+              {github && <a class="source" href={github}>View on GitHub</a>}
+              {demo && <a class="source" href={demo}>Watch demo</a>}
+            </div>
+            {viewer === 'hexumi' && <small class="hex-credit">Adapted CAD / Maksymilian Firkowski / <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small>}
+          </div>
+        </div>
+      </article>
+    );
+  })}
+</section>

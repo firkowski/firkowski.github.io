@@ -1,0 +1,74 @@
+#hexumi .feature > .hex-viewer,
+#hexumi .hex-viewer div {
+  margin-left: 0;
+}
+.hex-viewer {
+  min-width: 0;
+}
+.hex-stage {
+  position: relative;
+  aspect-ratio: 1.36;
+  width: 100%;
+}
+.hex-stage canvas,
+#hexumi .hex-stage img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: contain;
+}
+.hex-stage canvas {
+  display: block;
+}
+#hexumi .ready .hex-stage img {
+  display: none;
+}
+.hex-viewer .play {
+  visibility: hidden;
+  display: block;
+  font: inherit;
+  font-size: clamp(14px, 1.08vw, 18px);
+  letter-spacing: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-align: left;
+  min-width: 4em;
+  min-height: 44px;
+  cursor: pointer;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+}
+.hex-viewer.ready .play {
+  visibility: visible;
+}
+.hex-viewer .play:hover {
+  color: var(--secondary);
+}
+#hexumi .hex-credit {
+  display: block;
+  color: var(--secondary);
+  font-size: max(13px, 0.79em);
+  margin-top: 1.3em;
+}
+#hexumi .hex-credit a {
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+@media (max-width: 800px) {
+  #hexumi .hex-viewer {
+    width: 100%;
+  }
+  #hexumi .hex-stage {
+    max-height: 440px;
+  }
+}
+@media print {
+  .hex-viewer .play {
+    display: none;
+  }
+}

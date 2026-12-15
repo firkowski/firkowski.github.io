@@ -1,0 +1,21 @@
+name: Max Firkowski
+role: Autonomy & Control Engineer
+location: Zurich, Switzerland
+emails:
+  - label: Academic inquiries
+    address: academia@maxfirkowski.com
+  - label: ETH Zurich
+    address: mfirkowski@ethz.ch
+  - label: Work and other inquiries
+    address: contact@maxfirkowski.com
+github: https://github.com/firkowski
+linkedin: https://www.linkedin.com/in/maxfirkowski
+
+statement: >-
+  I’m an MSc student in Robotics, Systems and Control at ETH Zurich,
+  working on autonomous planning and control at AMZ Racing.
+specialization: >-
+  I specialize in uncertainty-aware estimation, planning and control for
+  mission-critical systems. I’m particularly interested in combining low-level
+  engineering with learning-based methods that know what they don’t know.
+cv: /CV.pdf

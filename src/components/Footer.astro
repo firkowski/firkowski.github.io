@@ -1,0 +1,19 @@
+---
+import { profile } from '../profile';
+---
+<footer id="contact" class="page">
+  <h2>Contact</h2>
+  <address>
+    {profile.emails.map(({ label, address }) => (
+      <a class="contact-row" href={'mailto:' + address}>
+        <span>{label}</span>
+        <span class="email">{address}</span>
+      </a>
+    ))}
+  </address>
+  <div>
+    <a href={profile.github}>GitHub</a>
+    <a href={profile.linkedin}>LinkedIn</a>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
