@@ -17,7 +17,6 @@
 - category: Embedded systems
   items:
     - STM32
-    - NVIDIA Jetson Orin
     - FreeRTOS
     - Zephyr
     - micro-ROS
@@ -30,8 +29,9 @@
     - Fusion 360
     - ANSYS Mechanical (incl. APDL)
 
-- category: Tools
+- category: Tools & platforms
   items:
     - Linux (Arch-based, Debian-based)
     - Docker
     - Git
+    - NVIDIA Jetson Orin
