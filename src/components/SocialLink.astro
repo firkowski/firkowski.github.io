@@ -1,0 +1,31 @@
+---
+import GitHubIcon from '../assets/icons/github.svg';
+import LinkedInIcon from '../assets/icons/linkedin.svg';
+
+interface Props {
+  service: 'github' | 'linkedin';
+  href: string;
+  newTab?: boolean;
+}
+const { service, href, newTab = false } = Astro.props;
+const Icon = service === 'github' ? GitHubIcon : LinkedInIcon;
+const label = service === 'github' ? 'GitHub' : 'LinkedIn';
+---
+<a
+  class="social-link"
+  href={href}
+  target={newTab ? '_blank' : undefined}
+  rel={newTab ? 'noopener noreferrer' : undefined}
+><Icon aria-hidden="true" focusable="false" />{label}</a>
+
+<style>
+  .social-link {
+    white-space: nowrap;
+  }
+  .social-link svg {
+    width: 0.9em;
+    height: 0.9em;
+    margin-inline-end: 0.4em;
+    vertical-align: -0.1em;
+  }
+</style>

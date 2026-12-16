@@ -1,5 +1,6 @@
 ---
 import { profile } from '../profile';
+import SocialLink from './SocialLink.astro';
 const [firstName, ...surname] = profile.name.split(' ');
 ---
 <header class="page" id="top">
@@ -7,8 +8,8 @@ const [firstName, ...surname] = profile.name.split(' ');
     <span>{profile.role}</span>
     <span>{profile.location}</span>
     <div class="profiles">
-      <a href={profile.github} target="_blank" rel="noopener noreferrer">GitHub</a>
-      <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <SocialLink service="github" href={profile.github} newTab />
+      <SocialLink service="linkedin" href={profile.linkedin} newTab />
     </div>
     <div class="sections">
       <a href="#journey">My journey</a>

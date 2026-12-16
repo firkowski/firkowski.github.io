@@ -1,5 +1,6 @@
 ---
 import { profile } from '../profile';
+import SocialLink from './SocialLink.astro';
 ---
 <footer id="contact" class="page">
   <h2>Contact</h2>
@@ -12,8 +13,8 @@ import { profile } from '../profile';
     ))}
   </address>
   <div>
-    <a href={profile.github}>GitHub</a>
-    <a href={profile.linkedin}>LinkedIn</a>
+    <SocialLink service="github" href={profile.github} />
+    <SocialLink service="linkedin" href={profile.linkedin} />
     <a href="#top">Back to top</a>
   </div>
 </footer>
