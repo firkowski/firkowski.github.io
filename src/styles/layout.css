@@ -78,7 +78,7 @@ h4,
 h1 {
   margin: min(2vw, 28px) 0 min(2.5vw, 40px, 4svh) -0.07em;
   /* Allow the two-line name to shrink on shorter desktop viewports. */
-  font-size: min(12vw, 200px, 24svh);
+  font-size: min(13.125vw, 220px, 26.5svh);
   line-height: 0.86;
 }
 h1 span {
