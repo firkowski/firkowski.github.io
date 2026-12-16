@@ -20,7 +20,7 @@ const experience = defineCollection({
     organization: text,
     position: text,
     dates: text,
-    image,
+    image: z.union([image, z.tuple([image, image, image])]),
     alt: text,
     credit: text,
     source: z.url(),

@@ -3,9 +3,12 @@ organization: Soft Robotics Lab, ETH Zurich
 position: Teaching Assistant / Real-World Robotics
 dates: 2026-present
 order: 30
-image: /images/real-world-robotics.jpg
-alt: A robotic hand holds a cube as students watch from behind a workbench
-credit: Real-World Robotics / ETH Zurich, 2025
+image:
+  - /images/rwr-glove.webp
+  - /images/rwr-hand.webp
+  - /images/rwr-blocks.webp
+alt: An articulated glove, a tendon-driven robotic hand and a robot arm beside a tower of blocks
+credit: Real-World Robotics / ETH Zurich
 source: https://rwr.ethz.ch/
 ---
 

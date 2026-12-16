@@ -68,6 +68,6 @@ The AMZ and ETH photographs were selected for the approved mockup. Confirm permi
 
 - [AMZ Racing](https://www.amzracing.ch/en) · [Frank Schaufelberger, track photo](https://amz-strapi-media-prod-01.f712.gos3.io/AMZ_Frank_Schaufelberger_9513_0_e546f9f2d2.jpg)
 - [Research Zeilinger, ETH Zurich](https://idsc.ethz.ch/research-zeilinger.html) · [Research image](https://idsc.ethz.ch/research-zeilinger/_jcr_content/par/singletopicoverview/image.imageformat.1564x880.181623335.jpg)
-- [Real-World Robotics, ETH Zurich](https://rwr.ethz.ch/) / [Robotic hand, 2025 course gallery](https://rwr.ethz.ch/images/gallery/2025/hand.jpg)
+- [Real-World Robotics, ETH Zurich](https://rwr.ethz.ch/) / Three photos supplied by Max. The image list in `content/experience/real-world-robotics.md` sets the order from left to right.
 - Simulations and robot rendering come from the GitHub repository linked in each project. The clips and images are local copies. Updating the source repositories will not automatically replace them.
 - Inter is self-hosted under the [SIL Open Font License](public/fonts/Inter-OFL.txt).

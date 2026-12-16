@@ -17,7 +17,13 @@ const roles = (await getCollection('experience', entry => !entry.data.draft))
         </div>
         <div class="job">
           <figure>
-            <img src={image} alt={alt} loading="lazy" decoding="async" />
+            {Array.isArray(image) ? (
+              <div class="triptych" role="img" aria-label={alt}>
+                {image.map(src => <img src={src} alt="" loading="lazy" decoding="async" />)}
+              </div>
+            ) : (
+              <img src={image} alt={alt} loading="lazy" decoding="async" />
+            )}
             <figcaption><a href={source}>{credit}</a></figcaption>
           </figure>
           <div>
