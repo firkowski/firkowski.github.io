@@ -4,10 +4,10 @@ position: Teaching Assistant / Real-World Robotics
 dates: 2026-present
 order: 30
 image:
+  - /images/rwr-blocks.webp
   - /images/rwr-glove.webp
   - /images/rwr-hand.webp
-  - /images/rwr-blocks.webp
-alt: An articulated glove, a tendon-driven robotic hand and a robot arm beside a tower of blocks
+alt: A robot arm beside a tower of blocks, an articulated glove and a tendon-driven robotic hand
 credit: Real-World Robotics / ETH Zurich
 source: https://rwr.ethz.ch/
 ---

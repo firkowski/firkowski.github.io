@@ -180,7 +180,7 @@ figure img {
 }
 .triptych {
   display: grid;
-  grid-template-columns: 33% 28% 39%;
+  grid-template-columns: 39% 33% 28%;
   grid-template-rows: 100%;
 }
 .triptych img {
@@ -188,13 +188,13 @@ figure img {
   min-height: 0;
 }
 .triptych img:nth-child(1) {
-  object-position: 67% center;
+  object-position: 40% center;
 }
 .triptych img:nth-child(2) {
-  object-position: right center;
+  object-position: 67% center;
 }
 .triptych img:nth-child(3) {
-  object-position: 40% center;
+  object-position: right center;
 }
 figcaption {
   margin-top: 0.55em;
