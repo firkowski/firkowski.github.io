@@ -180,7 +180,8 @@ figure img {
 }
 .triptych {
   display: grid;
-  grid-template-columns: 39% 33% 28%;
+  /* Match the two seams in the 1520px-wide ETH research photo. */
+  grid-template-columns: 506fr 539fr 475fr;
   grid-template-rows: 100%;
 }
 .triptych img {
@@ -188,7 +189,7 @@ figure img {
   min-height: 0;
 }
 .triptych img:nth-child(1) {
-  object-position: 40% center;
+  object-position: 42.5% center;
 }
 .triptych img:nth-child(2) {
   object-position: 67% center;
