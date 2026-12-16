@@ -5,7 +5,7 @@
 | Change | File |
 | --- | --- |
 | Name, statement, email, social links | [content/profile.yaml](content/profile.yaml) |
-| AMZ and ETH | [content/experience/](content/experience/) |
+| AMZ, ETH and Real-World Robotics | [content/experience/](content/experience/) |
 | Featured project and project rows | [content/projects/](content/projects/) |
 | Skill categories and tools | [content/skills.yaml](content/skills.yaml) |
 | Short entries in My journey, in display order | [content/appointments.yaml](content/appointments.yaml) |
@@ -39,7 +39,7 @@ expanded: true
 
 ## Compact rows and other roles
 
-Use `compact: true` on projects that need just a title, discipline and year. Edit `content/appointments.yaml` for the teaching role, Safran and the BSc. Use regular "-" dashes and "/" separators in visible text.
+Use `compact: true` on projects that need just a title, discipline and year. Edit `content/appointments.yaml` for Safran and the BSc. Use regular "-" dashes and "/" separators in visible text.
 
 ## HEXUMI
 
@@ -68,5 +68,6 @@ The AMZ and ETH photographs were selected for the approved mockup. Confirm permi
 
 - [AMZ Racing](https://www.amzracing.ch/en) · [Frank Schaufelberger, track photo](https://amz-strapi-media-prod-01.f712.gos3.io/AMZ_Frank_Schaufelberger_9513_0_e546f9f2d2.jpg)
 - [Research Zeilinger, ETH Zurich](https://idsc.ethz.ch/research-zeilinger.html) · [Research image](https://idsc.ethz.ch/research-zeilinger/_jcr_content/par/singletopicoverview/image.imageformat.1564x880.181623335.jpg)
+- [Real-World Robotics, ETH Zurich](https://rwr.ethz.ch/) / [Robotic hand, 2025 course gallery](https://rwr.ethz.ch/images/gallery/2025/hand.jpg)
 - Simulations and robot rendering come from the GitHub repository linked in each project. The clips and images are local copies. Updating the source repositories will not automatically replace them.
 - Inter is self-hosted under the [SIL Open Font License](public/fonts/Inter-OFL.txt).

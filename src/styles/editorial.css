@@ -22,6 +22,9 @@
   color: var(--paper);
   white-space: normal;
 }
+.job img[src="/images/real-world-robotics.jpg"] {
+  object-position: center bottom;
+}
 .appointments {
   margin-left: var(--indent);
 }
