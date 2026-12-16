@@ -21,10 +21,22 @@ body {
   width: min(var(--page-width), var(--max-width));
   margin-inline: auto;
 }
-/* Let taller desktop windows add space below the introduction. */
+/* Distribute desktop height while the name and indent scale toward tablet sizes. */
 @media (width > 800px) {
   header.page {
+    --opening-indent: clamp(8%, calc(8% + 25vw - 200px), 21.82%);
     min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+  }
+  header h1 {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  header .intro {
+    flex-shrink: 0;
   }
 }
 main {
@@ -84,20 +96,20 @@ h4,
 h1 {
   margin: min(2vw, 28px) 0 min(2.5vw, 40px, 4svh) -0.07em;
   /* Allow the two-line name to shrink on shorter desktop viewports. */
-  font-size: min(13.125vw, 220px, 26.5svh);
+  font-size: min(4vw + 140px, 220px, 26.5svh);
   line-height: 0.86;
 }
 h1 span {
-  margin-left: 21.5%;
+  margin-left: clamp(12%, calc(12% + 22vw - 176px), 21.5%);
   display: block;
 }
 .intro {
-  margin-left: var(--indent);
-  padding-bottom: min(4vw, 64px, 6svh);
+  margin-left: var(--opening-indent, var(--indent));
+  padding-bottom: min(12vw, max(4vw, 224px - 16vw), 12svh);
 }
 .lead {
   letter-spacing: -0.046em;
-  font-size: clamp(28px, 2.85vw, 48px);
+  font-size: clamp(28px, 1.05vw + 27.6px, 48px);
   line-height: 1.045;
 }
 .intro p + p {
