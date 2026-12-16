@@ -5,6 +5,11 @@
   color: var(--muted);
   margin-top: 1.5em;
 }
+@media (width > 800px) {
+  .intro p:last-child {
+    margin-top: 1.2em;
+  }
+}
 .reverse {
   background: var(--ink);
   color: var(--paper);
