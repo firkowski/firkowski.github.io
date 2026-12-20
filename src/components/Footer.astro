@@ -13,8 +13,11 @@ import SocialLink from './SocialLink.astro';
     ))}
   </address>
   <div>
-    <SocialLink service="github" href={profile.github} />
-    <SocialLink service="linkedin" href={profile.linkedin} />
-    <a href="#top">Back to top</a>
+    <p class="copyright">Website template © 2026 Maksymilian Firkowski. All rights reserved.</p>
+    <span class="footer-links">
+      <SocialLink service="github" href={profile.github} />
+      <SocialLink service="linkedin" href={profile.linkedin} />
+      <a href="#top">Back to top</a>
+    </span>
   </div>
 </footer>
