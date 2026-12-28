@@ -13,6 +13,19 @@ import '../styles/media.css';
 import '../styles/editorial.css';
 
 const title = profile.name + ' | Portfolio | ' + profile.role;
+const structuredData = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  mainEntity: {
+    '@type': 'Person',
+    name: profile.name,
+    alternateName: profile.alternateNames,
+    url: Astro.site,
+    jobTitle: profile.role,
+    description: profile.statement,
+    sameAs: [profile.github, profile.linkedin],
+  },
+}).replaceAll('<', '\\u003c');
 ---
 <!doctype html>
 <html lang="en">
@@ -27,6 +40,7 @@ const title = profile.name + ' | Portfolio | ' + profile.role;
     <meta property="og:title" content={title} />
     <meta property="og:description" content={profile.statement} />
     <meta property="og:url" content={Astro.site} />
+    <script is:inline type="application/ld+json" set:html={structuredData} />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
   </head>

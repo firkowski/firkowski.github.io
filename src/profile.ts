@@ -7,6 +7,7 @@ const text = z.string().trim().min(1);
 
 export const profile = z.object({
   name: text,
+  alternateNames: z.array(text),
   role: text,
   location: text,
   emails: z.array(z.object({ label: text, address: z.email() })).min(1),
