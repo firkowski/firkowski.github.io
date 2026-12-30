@@ -5,17 +5,19 @@
   font-display: swap;
 }
 :root {
-  --ink: #151515;
-  --paper: #ecece9;
-  --white: #f7f7f5;
+  --ink: #000000;
+  --paper: #e9ebee;
+  --white: #dadde2;
   --black: #101010;
-  --secondary: #535350;
-  --muted: #aaa;
-  --divider: #b6b6b1;
-  --section-line: #343432;
+  --secondary: #505357;
+  --muted: #93969b;
+  --divider: #b2b6bb;
+  --section-line: #33363a;
+  --contact-line: #36383c;
   --font: Inter, Arial, sans-serif;
   --weight: 430;
   --display-spacing: -0.058em;
+  --small-spacing: -0.015em;
   --page-width: 94.6%;
   --max-width: 1600px;
   --indent: 21.82%;
