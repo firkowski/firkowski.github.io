@@ -39,7 +39,7 @@ expanded: true
 
 ## Compact rows and other roles
 
-Use `compact: true` on projects that need just a title, discipline and year. Edit `content/appointments.yaml` for Safran and the BSc. Use regular "-" dashes and "/" separators in visible text.
+Use `compact: true` on projects that need just a title, discipline and year. Edit `content/appointments.yaml` for Safran and the BSc. Use regular "-" dashes and "/" separators in visible text. The site adds the northeast arrow to external links in prose, project links and profile links, so leave it out of the content.
 
 ## HEXUMI
 

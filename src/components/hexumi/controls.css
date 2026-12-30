@@ -40,7 +40,7 @@
   padding: 0;
   border: 0;
   background: none;
-  color: var(--ink);
+  color: var(--black);
 }
 .hex-viewer.ready .play {
   visibility: visible;
@@ -52,6 +52,7 @@
   display: block;
   color: var(--secondary);
   font-size: max(13px, 0.79em);
+  letter-spacing: var(--small-spacing);
   margin-top: 1.3em;
 }
 #hexumi .hex-credit a {

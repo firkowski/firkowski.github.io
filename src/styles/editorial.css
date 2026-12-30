@@ -12,14 +12,14 @@
 }
 .reverse {
   background: var(--ink);
-  color: var(--paper);
+  color: var(--white);
   padding: 0 0.11em 0.035em;
   line-height: 1.35;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
 .meta .reverse {
-  color: var(--paper);
+  color: var(--white);
   white-space: normal;
 }
 .appointments {
@@ -51,7 +51,7 @@
 #hexumi h3 {
   font-size: min(5.25vw, 89px);
   line-height: 0.98;
-  letter-spacing: -0.06em;
+  letter-spacing: var(--display-spacing);
   margin: 0 0 0.28em -0.065em;
 }
 #hexumi img {
