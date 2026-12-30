@@ -5,6 +5,8 @@
   font-display: swap;
 }
 :root {
+  /* Opt out of automatic dark mode in Chromium browsers. The palette sets its own light and dark areas. */
+  color-scheme: only light;
   --ink: #000000;
   --paper: #e9ebee;
   --white: #dadde2;
